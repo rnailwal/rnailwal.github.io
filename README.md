@@ -103,15 +103,6 @@ With [A. Anand](https://home.iitk.ac.in/~akasha/) and [S. Chavan](https://home.i
 - *IWOTA 2022*  
   Kraków, Poland · September 6–10, 2022
 
-## Learning Resources
-
-- [C*-algebras and the spectral theorem](https://nptel.ac.in/courses/111108164) — NPTEL
-
-- [Algebraic topology](https://www.youtube.com/playlist?list=PLOROtRhtegr7DmeMyFxfKxsljAVsAn_X4) — lecture playlist
-
-- [Lie algebras](https://www.youtube.com/playlist?list=PLVMgvCDIRy1zJ6iJHLC_lWgIwY4AhviZ-) — lecture playlist
-
-- [Mathematical Adventures](https://www.youtube.com/@mathematicaladventures/featured) — YouTube channel
 
 ## Photos
 
