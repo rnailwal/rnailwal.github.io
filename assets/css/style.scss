@@ -9,7 +9,7 @@ body {
   font-size: 16px;
   line-height: 1.7;
   color: #333;
-  background: #f8faf7;              /* off-white */
+  background: #fdfbf7;              /* warm ivory */
 }
 
 /* Clear headings */
@@ -115,8 +115,8 @@ section li {
     padding: 30px;
     background: linear-gradient(
       to right,
-      #efe7da 0 320px,              /* Warm sand: name side */,        
-      #f8faf7 320px                 /* off-white: publications side */
+      #efe7da 0 320px,              /* warm sand: name side */
+      #fdfbf7 320px                 /* warm ivory: publications side */
     ) fixed;
   }
 
