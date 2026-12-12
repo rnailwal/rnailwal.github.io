@@ -180,3 +180,17 @@ body {
 .wrapper > header p.view {
   display: none;
 }
+/* Two-tone background: blue name side, ivory publications side */
+@media screen and (min-width: 961px) {
+  body {
+    background-image:
+      linear-gradient(
+        to right,
+        rgba(51, 104, 142, 0.18) 0 320px,
+        rgba(255, 252, 245, 0.65) 320px
+      ),
+      url("/images/brown-paper-texture-background.jpg");
+    background-size: 100% 100%, 1200px auto;
+    background-attachment: fixed, scroll;
+  }
+}
