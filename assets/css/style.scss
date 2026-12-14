@@ -103,21 +103,24 @@ section li {
   margin-top: 0;
 }
 
+/* Journal names */
 .journal {
   color: #800000;
   font-style: italic;
 }
 
-/* Use the available screen width on computers */
+/* Desktop layout */
 @media screen and (min-width: 961px) {
   body {
     margin: 0;
     padding: 30px;
+
+    /* Light grey sidebar and white main content */
     background: linear-gradient(
       to right,
-      #ffffff 0 319px,          /* name side */
-      #e5e7eb 319px 320px,      /* dividing line */
-      #ffffff 320px             /* publications side */
+      #f3f4f6 0 319px,         /* Light cool grey sidebar */
+      #d9dee4 319px 320px,     /* Subtle vertical divider */
+      #ffffff 320px            /* White main content */
     ) fixed;
   }
 
@@ -171,6 +174,7 @@ section li {
   text-align: center;
 }
 
+/* Mobile photo gallery */
 @media (max-width: 480px) {
   .photo-gallery {
     grid-template-columns: 1fr;
