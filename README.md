@@ -108,7 +108,7 @@ With [A. Anand](https://home.iitk.ac.in/~akasha/) and [S. Chavan](https://home.i
 
 - **Postdoctoral Fellow** · November 2026–Present  
   Nalanda University, India  
-  Mentor: Prof. T. Prasad
+  Mentor: Prof. [T. Prasad](https://nalandauniv.edu.in/faculty-info/dr-prasad-t/)
 
 - **Research Associate** · June–July 2026  
   Indian Institute of Technology Kanpur, India  
