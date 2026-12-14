@@ -103,6 +103,41 @@ With [A. Anand](https://home.iitk.ac.in/~akasha/) and [S. Chavan](https://home.i
 - *IWOTA 2022*  
   Kraków, Poland · September 6–10, 2022
 
+  
+## Academic Appointments
+
+- **Postdoctoral Fellow** · November 2026–Present  
+  Nalanda University, India  
+  Mentor: Prof. T. Prasad
+
+- **Research Associate** · June–July 2026  
+  Indian Institute of Technology Kanpur, India  
+  Mentor: Prof. Sameer Chavan
+
+- **Postdoctoral Fellow** · November 2024–April 2026  
+  Institute of Mathematics, Physics and Mechanics (IMFM), Ljubljana, Slovenia  
+  Mentor: Dr. [Aljaž Zalar](https://zalara.github.io/)
+
+- **Postdoctoral Fellow** · April–November 2024  
+  Indian Institute of Technology Madras, India  
+  Mentor: Dr. Surjit Kumar
+
+- **Research Associate** · December 2023–April 2024  
+  BITS Pilani, K. K. Birla Goa Campus, India  
+  Mentor: Dr. [Monojit Bhattacharjee](https://www.bits-pilani.ac.in/goa/monojit-bhattacharjee/)
+
+## Education
+
+- **Ph.D. in Mathematics** · 2018–2023  
+  Indian Institute of Technology Kanpur, India  
+  Thesis: *Joint complete monotonicity of rational functions in two variables and toral m-isometric pairs*  
+  Supervisors: Prof. [Akash Anand](https://home.iitk.ac.in/~akasha/) and Prof. [Sameer Chavan](https://home.iitk.ac.in/~chavan/)
+
+- **M.Sc. in Mathematics** · 2015–2017  
+  Indian Institute of Technology Indore, India
+
+- **B.Sc. (Hons.) in Mathematics** · 2011–2014  
+  Rajdhani College, University of Delhi, India
 
 ## Photos
 
