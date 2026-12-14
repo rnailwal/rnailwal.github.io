@@ -112,7 +112,7 @@ With [A. Anand](https://home.iitk.ac.in/~akasha/) and [S. Chavan](https://home.i
 
 - **Research Associate** · June–July 2026  
   Indian Institute of Technology Kanpur, India  
-  Mentor: Prof. Sameer Chavan
+  Mentor: Prof. [Sameer Chavan](https://home.iitk.ac.in/~chavan/)
 
 - **Postdoctoral Fellow** · November 2024–April 2026  
   Institute of Mathematics, Physics and Mechanics (IMFM), Ljubljana, Slovenia  
@@ -120,7 +120,7 @@ With [A. Anand](https://home.iitk.ac.in/~akasha/) and [S. Chavan](https://home.i
 
 - **Postdoctoral Fellow** · April–November 2024  
   Indian Institute of Technology Madras, India  
-  Mentor: Dr. Surjit Kumar
+  Mentor: Dr. [Surjit Kumar](https://math.iitm.ac.in/innerfaculty.php?fname=Surjit)
 
 - **Research Associate** · December 2023–April 2024  
   BITS Pilani, K. K. Birla Goa Campus, India  
